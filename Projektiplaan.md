@@ -1,5 +1,5 @@
 # Dolla Dolla Bill
-Projekti eesmärgiks on luua veebikeskkond, kuhu saab oma kulutusi kirja panna kategooriate haaval selleks, et omada paremaks ülevaadet oma rahalistest väljaminekutest ning lisaks sellele võimaldab veebikeskkond kuvada saadud andmeid kasutajale heal ülevaatlikul kujul.
+Projekti eesmärgiks on luua veebikeskkond, kuhu saab oma kulutusi kirja panna kategooriate haaval selleks, et omada paremat ülevaadet oma rahalistest väljaminekutest ning lisaks sellele võimaldab veebikeskkond kuvada saadud andmeid kasutajale heal ülevaatlikul kujul.
 
 ### 1. iteratsioon
 Üldine 
