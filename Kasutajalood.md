@@ -1,5 +1,5 @@
 # Esimene iteratsioon:
-* Kasutajana soovin lisada oma kulutusi (alati koos kategooriaga)
+* Kasutajana soovin lisada oma kulutusi
 * Kasutajana soovin lisada oma kulutusi kasutaja defineeritud kategooriasse
 * Kasutajana soovin lisada oma kulude kategooriaid
 
