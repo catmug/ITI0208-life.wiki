@@ -1,2 +1,11 @@
-# Plan of attack
-* [Initial plan](https://github.com/notapotplant/ITI0208-life/wiki/Projektiplaan)
+# Expense tracker
+## Plaan
+* [Algne plaan](https://github.com/notapotplant/ITI0208-life/wiki/Projektiplaan)
+* [Kasutajalood](https://github.com/notapotplant/ITI0208-life/wiki/Kasutajalood)
+* [Prototüübid](https://github.com/notapotplant/ITI0208-life/wiki/Protot%C3%BC%C3%BCbid)
+## Iteratsioonid
+* [I-iteratsioon](https://github.com/notapotplant/ITI0208-life/wiki/I-iteratsioon)
+* [II-iteratsioon](https://github.com/notapotplant/ITI0208-life/wiki/II-iteratsioon)
+* [III-iteratsioon](https://github.com/notapotplant/ITI0208-life/wiki/III-iteratsioon)
+## Retrospektiivid
+* [I-retrospektiiv](https://github.com/notapotplant/ITI0208-life/wiki/I-Retro)
