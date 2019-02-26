@@ -5,13 +5,13 @@
 
 ## Ülesanded + funktsionaalsus
 ### Üldine 
-* Stacki valik
-* Andmemudelite valimine
-* Esmane kujundusvalik
-* User stories / action flow
+* Stacki valik✓
+* Andmemudelite valimine✓
+* Esmane kujundusvalik✓
+* User stories / action flow✓
 
 ### Funktsionaalsus
 * Kulutuse sisestamine ✓
 * Kulutuste CRUD + baasvaated
-* Kulutuste vaatamine 
-* Kategooriate CRUD + baasvaated
+* Kulutuste vaatamine ✓
+* Kategooriate CRUD + baasvaated✓
