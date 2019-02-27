@@ -7,7 +7,7 @@ Technical debt:
 * Rename class fields, table columns, frontend variables
 * Add DTO's to simplyfy api
 * Add JPA
-* Should we validate??
+* Should we validate?? see vee validate js
 
 Bug:
 * When editing expense in modal category is not selected
@@ -19,3 +19,5 @@ Rewrite:
 
 Enhancement:
 * User gets feedback when adds/deletes/updates
+* Add login
+* add month view/ add week view / add period view (this is the same component)
