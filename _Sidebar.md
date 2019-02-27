@@ -7,5 +7,7 @@
 * [I-iteratsioon](https://github.com/notapotplant/ITI0208-life/wiki/I-iteratsioon)
 * [II-iteratsioon](https://github.com/notapotplant/ITI0208-life/wiki/II-iteratsioon)
 * [III-iteratsioon](https://github.com/notapotplant/ITI0208-life/wiki/III-iteratsioon)
+## Aruanded
+* [I-iteratsioon](https://github.com/notapotplant/ITI0208-life/wiki/Esimese-iteratsiooni-aruanne)
 ## Retrospektiivid
 * [I-retrospektiiv](https://github.com/notapotplant/ITI0208-life/wiki/I-Retro)
