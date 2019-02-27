@@ -4,8 +4,8 @@ Saime valmis rakenduse, kus on võimalik sisestada kulutusi. kulutuse sisestamis
 
 Tiimiliikmete rollid ja tegevused:
 * Mikk - Technical lead. Sai vuega kohe sõbraks ning oskas teisi tiimiliikmeid aidata - tiimi kõige kogenum liige.Esimeses iteratsioonis tegi algse stacki valiku ning setupi. Tõi sisse bootstrapi
-* Priit - Andmemudel. Vue komponent kategooriate valiku tegemiseks. backendi muudatused, et saaks muuta kategooriaid ning kustutada kulutusi.
-* Krista - esialgu tegeles andmebaasiga. Esialgse välimuse prototüüp. Lõi tabeleid, tegi vajalikud mudelid, daod ja kontrollerid kulutustele ning kategooriatele. Dummy data loomine. Seejärel tutvus ning tegi esimesi katsetusi vue.js-ga ning lõpuks lõi vue komponendi, et saaks muuta kategooriate nime.
+* Priit - Andmemudel. Front-end kulutuste sisestamiseks. Backendis võimalus lisada ning muuta kategooriaid ning kustutada kulutusi.
+* Krista -  Esialgse välimuse prototüüp. Backendis kulutuste sisestamine. Dummy data loomine. Seejärel tutvus ning tegi esimesi katsetusi vue.js-ga ning lõpuks tegi front-endis kategooriate nime muutmise võimaluse.
 
 Järgmiseks iteratsiooniks:
 * Kulutuste muutmine
