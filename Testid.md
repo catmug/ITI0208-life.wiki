@@ -10,3 +10,7 @@ Mittefunktsionaalsed
 1. Kasutaja saab tagasiside kui ta on kursoriga nupu kohal
 2. Kasutaja saab tagasiside kui ta sisestab expensi
 3. Kas on ilus
+4. Kas expense'i sisestamine on mugav
+5. Kas layout on loogilise ülesehitusega/vastab headele tavadele
+
+Testjuhtum:
