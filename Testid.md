@@ -15,10 +15,5 @@ Mittefunktsionaalsed
 
 Testjuhtum:
 
-+-----------------------+----------------------+----------------+------+
-| Test Scenario ID      | Login-supertest-1    |                |      |
-+-----------------------+----------------------+----------------+------+
-| Test Case Description | Login                | Test Priority  | High |
-+-----------------------+----------------------+----------------+------+
-| Pre-Requisite         | A valid user account | Post-Requisite | NA   |
-+-----------------------+----------------------+----------------+------+
+<table><tr><th>Test Scenario ID</th><th>Login-supertest-1</th><th></th><th></th></tr><tr><td>Test Case Description</td><td>Login</td><td>Test Priority</td><td>High</td></tr><tr><td>Pre-Requisite</td><td>A valid user account</td><td>Post-Requisite</td><td>NA</td></tr></table>
+
