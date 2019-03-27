@@ -14,3 +14,7 @@ Mittefunktsionaalsed
 5. Kas layout on loogilise ülesehitusega/vastab headele tavadele
 
 Testjuhtum:
+| Test Scenario ID      | Login-supertest-1    |                |      |
+|-----------------------|----------------------|----------------|------|
+| Test Case Description | Login                | Test Priority  | High |
+| Pre-Requisite         | A valid user account | Post-Requisite | NA   |
