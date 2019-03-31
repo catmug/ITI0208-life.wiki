@@ -135,8 +135,8 @@ Testjuhtum:
     </tr>
 	<tr>
         <td>9</td>
+        <td>Save expense</td>
         <td>Click "save" button</td>
-        <td>Category: Food</td>
         <td>some feedback</td>
         <td>nothing</td>
         <td></td>
