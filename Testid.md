@@ -136,7 +136,7 @@ Testjuhtum:
 	<tr>
         <td>9</td>
         <td>Change category</td>
-        <td>Click "choose category" and choose another category "Electronics"</td>
+        <td>Click "choose category" and choose "Electronics"</td>
         <td>Electronics</td>
         <td>Electronics</td>
         <td></td>
@@ -148,7 +148,7 @@ Testjuhtum:
         <td>Save the changes</td>
         <td>Click "save" button</td>
         <td>some feedback</td>
-        <td>nothing</td>
+        <td>NA</td>
         <td></td>
         <td>Pass</td>
         <td>some kind of feedback would be nice</td>
