@@ -97,23 +97,53 @@ Testjuhtum:
         <td>Takes 2 clicks to redirect</td>
     </tr>
     <tr>
-    <td>5</td>
-    <td>Go to settings tab </td>
-    <td>Click settings tab</td>
-    <td>Settings tab opens</td>
-    <td>Settings tab opens</td>
-    <td></td>
-    <td>Pass</td>
-    <td></td>
-</tr>
+		<td>5</td>
+		<td>Go to settings tab </td>
+		<td>Click settings tab</td>
+		<td>Settings tab opens</td>
+		<td>Settings tab opens</td>
+		<td></td>
+		<td>Pass</td>
+		<td></td>
+	</tr>
     <tr>
         <td>6</td>
-        <td>Insert expense amount<br>and new name</td>
-        <td>Set amount as 10</td>
+        <td>Insert expense amount</td>
+        <td>Amount: as 10</td>
         <td>10</td>
         <td>10</td>
         <td></td>
         <td>Pass</td>
         <td></td>
+    </tr>
+	<tr>
+        <td>7</td>
+        <td>Insert comment</td>
+        <td>Comment: fries</td>
+        <td>fries</td>
+        <td>fries</td>
+        <td></td>
+        <td>Pass</td>
+        <td></td>
+    </tr>
+	<tr>
+        <td>8</td>
+        <td>Choose category</td>
+        <td>Category: Food</td>
+        <td>Food</td>
+        <td>Food</td>
+        <td></td>
+        <td>Pass</td>
+        <td></td>
+    </tr>
+	<tr>
+        <td>9</td>
+        <td>Click "save" button</td>
+        <td>Category: Food</td>
+        <td>some feedback</td>
+        <td>nothing</td>
+        <td></td>
+        <td>Pass</td>
+        <td>feedback needs to be added</td>
     </tr>
 </table>
