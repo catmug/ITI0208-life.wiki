@@ -37,7 +37,7 @@ Testjuhtum:
     </tr>
     <tr>
         <td>Pre-Requisite</td>
-        <td>NA</td>
+        <td>At least one saved expense to edit</td>
         <td>Post-Requisite</td>
         <td>NA</td>
     </tr>
