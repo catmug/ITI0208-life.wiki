@@ -12,3 +12,4 @@
 * [Turvalisus](https://github.com/notapotplant/ITI0208-life/wiki/Turvauuring-ISKE-0.0001)
 ## Retrospektiivid
 * [I-retrospektiiv](https://github.com/notapotplant/ITI0208-life/wiki/I-Retro)
+* [II-retrospektiiv](https://github.com/notapotplant/ITI0208-life/wiki/II-Retrospektiiv)
