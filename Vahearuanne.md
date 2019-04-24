@@ -1,11 +1,15 @@
 ## Valminud
-Valideerimine põhivormidele. Kujunduse uuendus. Logo. 
+Valideerimine põhivormidele. Kujunduse uuendus. Logo. Süsteemi infrastruktuur.
 
 ## Tiimiliikme roll ja tehtud töö
 ### Mikk
-Sellest iteratsioonist DevOps
+Sellest iteratsioonist DevOps.
+Production keskonna ülespanek.
+Konfiguratsioonide refaktoreerimine
+
 ### Krista
 ### Priit
+JPA põhine refaktoreerimine.
 
 ## Probleemid
 Uute tehnoloogiate üleküllus.
