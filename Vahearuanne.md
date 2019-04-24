@@ -20,7 +20,11 @@ Kevad jõudis kätte ning samuti ka proovitööde periood
 
 ## Tehtavad tööd ja vastutusala
 Front-end ja valideerimine nii front kui backendis - Krista
+
 kulutuste vaatamine perioodide vältel - Priit
+
 kulutuste eesmärgi lisamine - Mikk
+
 Bugfixid - kõik
+
 
