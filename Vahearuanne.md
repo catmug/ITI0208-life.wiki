@@ -15,6 +15,8 @@ JPA põhine refaktoreerimine.
 
 ## Probleemid
 Uute tehnoloogiate üleküllus.
+Veevalidate ei olnud nii lihtne kui esialgu arvasime.
+Kevad jõudis kätte ning samuti ka proovitööde periood
 
 ## Tehtavad tööd ja vastutusala
 Front-end ja valideerimine nii front kui backendis - Krista
