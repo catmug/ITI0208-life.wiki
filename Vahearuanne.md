@@ -1,9 +1,12 @@
-Valminud
+## Valminud
 
 
-Tiimiliikme roll ja tehtud töö
+## Tiimiliikme roll ja tehtud töö
+### Mikk
+### Krista
+### Priit
 
-Probleemid
+## Probleemid
 
 
 järelejäänud tegevused viimaseks kaheks nädalaks ja milline tiimiliige tegevuste eest vastutab
