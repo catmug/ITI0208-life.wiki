@@ -25,6 +25,8 @@ kulutuste vaatamine perioodide vältel - Priit
 
 kulutuste eesmärgi lisamine - Mikk
 
+deploy'imise lihtsustamine - Mikk
+
 Bugfixid - kõik
 
 Täpsem ülevaade https://github.com/notapotplant/ITI0208-life/projects/3
