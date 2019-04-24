@@ -8,6 +8,8 @@ Production keskonna ülespanek.
 Konfiguratsioonide refaktoreerimine. 
 
 ### Krista
+Front-endi edasi arendamine. sisselogimise ja registreerimise vaated ilusamaks. väikesed bugfixid. VeeValidatei kasutuselevõtt ning sellega tutvumine. Front-end form validation. 
+
 ### Priit
 JPA põhine refaktoreerimine.
 
@@ -15,3 +17,8 @@ JPA põhine refaktoreerimine.
 Uute tehnoloogiate üleküllus.
 
 ## Tehtavad tööd ja vastutusala
+Front-end ja valideerimine nii front kui backendis - Krista
+kulutuste vaatamine perioodide vältel - Priit
+kulutuste eesmärgi lisamine - Mikk
+Bugfixid - kõik
+
