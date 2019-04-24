@@ -5,7 +5,7 @@ Valideerimine põhivormidele. Kujunduse uuendus. Logo. Süsteemi infrastruktuur.
 ### Mikk
 Sellest iteratsioonist DevOps.
 Production keskonna ülespanek.
-Konfiguratsioonide refaktoreerimine
+Konfiguratsioonide refaktoreerimine. 
 
 ### Krista
 ### Priit
