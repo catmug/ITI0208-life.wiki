@@ -8,5 +8,4 @@
 
 ## Probleemid
 
-
-järelejäänud tegevused viimaseks kaheks nädalaks ja milline tiimiliige tegevuste eest vastutab
+## Tehtavad tööd ja vastutusala
