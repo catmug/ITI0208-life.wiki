@@ -8,7 +8,7 @@ Production keskonna ülespanek.
 Konfiguratsioonide refaktoreerimine. 
 
 ### Krista
-Front-endi edasi arendamine. sisselogimise ja registreerimise vaated ilusamaks. väikesed bugfixid. VeeValidatei kasutuselevõtt ning sellega tutvumine. Front-end form validation. 
+Front-endi edasi arendamine. Sisselogimise ja registreerimise vaated ilusamaks. Väikesed bugfixid. VeeValidatei kasutuselevõtt ning sellega tutvumine. Front-end form validation. 
 
 ### Priit
 JPA põhine refaktoreerimine.
