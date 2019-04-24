@@ -14,7 +14,7 @@ Front-endi edasi arendamine. sisselogimise ja registreerimise vaated ilusamaks. 
 JPA põhine refaktoreerimine.
 
 ## Probleemid
-Uute tehnoloogiate üleküllus.
+Uute tehnoloogiate üleküllus. 
 Veevalidate ei olnud nii lihtne kui esialgu arvasime.
 Kevad jõudis kätte ning samuti ka proovitööde periood
 
@@ -26,5 +26,7 @@ kulutuste vaatamine perioodide vältel - Priit
 kulutuste eesmärgi lisamine - Mikk
 
 Bugfixid - kõik
+
+Täpsem ülevaade https://github.com/notapotplant/ITI0208-life/projects/3
 
 
