@@ -14,9 +14,9 @@ Front-endi edasi arendamine. sisselogimise ja registreerimise vaated ilusamaks. 
 JPA põhine refaktoreerimine.
 
 ## Probleemid
-Uute tehnoloogiate üleküllus. 
+Uute tehnoloogiate üleküllus. Kui on kesised teadmised kasutatavatest tehnoloogiatest siis tegeliku toote ärivajadused jäävad tahaplaanile.
+
 Veevalidate ei olnud nii lihtne kui esialgu arvasime.
-Kevad jõudis kätte ning samuti ka proovitööde periood
 
 ## Tehtavad tööd ja vastutusala
 Front-end ja valideerimine nii front kui backendis - Krista
