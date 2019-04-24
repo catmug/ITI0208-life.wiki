@@ -11,6 +11,7 @@
 * [I-iteratsioon](https://github.com/notapotplant/ITI0208-life/wiki/Esimese-iteratsiooni-aruanne)
 * [II-iterasioon](https://github.com/notapotplant/ITI0208-life/wiki/Teise-iteratsiooni-aruanne)
 * [Turvalisus](https://github.com/notapotplant/ITI0208-life/wiki/Turvauuring-ISKE-0.0001)
+* [Vahearuanne](https://github.com/notapotplant/ITI0208-life/wiki/Vahearuanne)
 ## Retrospektiivid
 * [I-retrospektiiv](https://github.com/notapotplant/ITI0208-life/wiki/I-Retro)
 * [II-retrospektiiv](https://github.com/notapotplant/ITI0208-life/wiki/II-Retrospektiiv)
