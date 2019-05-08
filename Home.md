@@ -19,7 +19,7 @@ Class diagram:
 
 npm, gradle, vue cli
 
-bootstrap-vue, bootstrap, sass, jquery, popper.js, vee validate, v-calendar
+vue, bootstrap-vue, bootstrap, sass, jquery, popper.js, vee validate, v-calendar
 
 Spring Boot, JPA
 
