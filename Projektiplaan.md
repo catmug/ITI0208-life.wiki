@@ -21,7 +21,7 @@ Funktsionaalsus
 * Kasutaja sätted
 * * Kuu kulutuste vaatamine
 * * Nädala kaupa kulutuste vaatamine
-* * Kokkuvõtted kategooriate kaupa (s.h. visualiseerimine)
+* * Kokkuvõtted kategooriate kaupa
 
 * Erinevad kulutuste sisestusmeetodid
 * * Touchpad moneyentry
