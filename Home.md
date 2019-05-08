@@ -1,5 +1,7 @@
 Welcome to the Expense tracker wiki!
 
+The aim of Expense Tracker is to give you an overview of your spending habits.
+
 To get started visit our [initial plan](https://github.com/notapotplant/ITI0208-life/wiki/Projektiplaan) to tackle the project.
 
 To run your own project see our [README](https://github.com/notapotplant/ITI0208-life/blob/master/README.md)
