@@ -1,10 +1,10 @@
-Welcome to the Dolla Dolla Bill* wiki!
+Welcome to the Expense tracker wiki!
 
 To get started visit our [initial plan](https://github.com/notapotplant/ITI0208-life/wiki/Projektiplaan) to tackle the project.
 
+Project architecture:
+![](https://i.imgur.com/9tUwUL3.png)
 
-![Picture](https://imgur.com/9tUwUL3.PNG)
-
-![](https://imgur.com/BPexLxt.PNG)
-*placeholder name
+Class diagram:
+![](https://i.imgur.com/BPexLxt.png)
 
